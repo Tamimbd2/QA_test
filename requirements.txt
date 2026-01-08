@@ -1,0 +1,14 @@
+# Essential Selenium and WebDriver
+selenium==4.39.0
+webdriver-manager==4.0.2
+
+# Testing Framework
+pytest==8.3.4
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+
+# Utilities
+python-dotenv==1.2.1
+
+# Note: Pillow, allure-pytest, openpyxl, and pandas are optional
+# Install individually if needed for advanced features
